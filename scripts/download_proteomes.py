@@ -123,7 +123,7 @@ def main(species_file, out_dir):
 if __name__ == "__main__":
     if len(sys.argv) != 3:
         print(
-            "Usage: python download_fungal_proteomes_by_directory.py "
+            "Usage: python download_proteomes.py "
             "species.txt output_dir/"
         )
         sys.exit(1)

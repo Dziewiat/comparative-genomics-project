@@ -1,0 +1,5 @@
+Tree 1: results/consensus_tree.tre
+Tree 2: data/mrp_paper_supertree.nwk
+Number of taxa: 28
+RF distance: 2
+Normalized RF: 0.0714285714285714

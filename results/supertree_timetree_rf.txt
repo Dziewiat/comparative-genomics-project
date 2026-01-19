@@ -1,0 +1,5 @@
+Tree 1: results/supertree.tre
+Tree 2: data/timetree_tree.nwk
+Number of taxa: 28
+RF distance: 0
+Normalized RF: 0

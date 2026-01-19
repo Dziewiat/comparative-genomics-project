@@ -1,12 +1,11 @@
-#!/usr/bin bash
-
+#!/usr/bin/env bash
 
 # Download proteomes from NCBI
-python scripts/download_proteomes.py raw_data/species_names.txt raw_data/proteomes/       
+python scripts/download_proteomes.py $1 data/proteomes/       
 
 # Map proteome ids and merge                             
 python scripts/map_merge_proteomes.py \
-    -i raw_data/proteomes \
+    -i data/proteomes \
     -o processed_data/all_proteomes.fasta    
 
 # Cluster proteomes                   
@@ -31,7 +30,8 @@ cat processed_data/gene_family_trees/*.nwk > processed_data/gene_trees.tre
 
 # Compute consensus tree
 mkdir results
-Rscript scripts/compute_consensus_tree.r
+Rscript scripts/compute_and_analyze_consensus_tree.r
 
 # Compute supertree
 java -jar Astral/astral.5.7.8.jar -i processed_data/gene_trees.tre -o results/supertree.tre
+Rscript scripts/analyze_supertree.r
