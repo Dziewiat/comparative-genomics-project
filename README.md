@@ -1,3 +1,6 @@
+# For replication
+GitHub repository link: https://github.com/Dziewiat/comparative-genomics-project
+
 # Requirements
 To use this pipeline you have to install the following command line tools:
 - `mmseqs` (gene clustering)
